@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tech Company Website</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inika:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+<style>
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+.header {
+  background-color: #D999F2;
+  padding: 30px 40px;
+}
+
+/* ============ LEFT SECTION (Logo + Company Name) ============ */
+.left-wrapper {
+  display: flex;
+  flex-direction: column;     /* Logo above, text below */
+  align-items: flex-start;
+}
+
+.logo {
+  width: 150px;               /* EXACT screenshot size */
+}
+
+.company-name {
+  font-family: 'Inika', serif;
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0px 0 0 0;
+}
+
+/* ============ SEARCH BAR ============ */
+.search-wrapper {
+  display: flex;
+  align-items: center;
+  width: 55%;
+  height: 60px;
+  background: white;
+  border-radius: 10px;
+  padding: 0 20px;
+  margin-left: 40px;  /* Perfect spacing from logo side */
+  margin-top: -60px;
+}
+
+.search-wrapper input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 27px;
+}
+
+.search-wrapper i {
+font-size: 25px;
+}
+
+
+/* ============ RIGHT SIDE ICONS ============ */
+.right-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.right-wrapper i{
+  width: 28px;
+  cursor: pointer;
+  font-size: 25px;
+  margin-top: -60px;
+}
+
+.register-btn {
+  background: #13B82E;
+  border: none;
+  padding: 10px 28px;
+  font-size: 18px;
+  font-weight: 600;
+  color: black;
+  border-radius: 7px;
+  cursor: pointer;
+  margin-top: -60px;
+}
+
+/* ============ TOP ROW STRUCTURE ============ */
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ============ NAVIGATION ============ */
+.nav-links {
+  margin-top:-28px;
+  display: flex;
+  justify-content: center;
+  gap: 55px;
+  margin-left:500px;
+}
+
+.nav-links a {
+  font-family: 'Inika', serif;
+  font-size: 20px;
+  font-weight: 700;
+  text-decoration: none;
+  color: black;
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+
+  <div class="header-top">
+
+    <!-- LEFT SIDE: LOGO + COMPANY NAME -->
+    <div class="left-wrapper">
+      <img src="Images/logo1.png" class="logo">
+      <h2 class="company-name">Tech Company</h2>
+    </div>
+
+    <!-- SEARCH BAR (middle) -->
+    <div class="search-wrapper">
+      <input type="text" placeholder="Search For"  id="searchBox" onkeydown="checkEnter(event)">
+    
+       <i class="fa-solid fa-magnifying-glass"></i>
+
+    </div>
+
+    <!-- RIGHT SIDE: CART + BELL + REGISTER -->
+    <div class="right-wrapper">
+      <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-bell"></i>
+       <button class="register-btn" id="regBtn" onclick="changeToLogout()">Register</button>
+    
+      <div class="dropdown" id="dropdownMenu">
+          <div class="dropdown-header">My Accounts</div>
+          <a href="mypersonal.html">Personal Information<i class="fa-solid fa-arrow-right-long"></i></a>
+    
+        </div>
+      </div>
+
+  </div>
+
+  <!-- NAVIGATION BELOW -->
+ <nav class="nav-links">
+    <a onclick="goTo('home.html')">Home</a>
+    <a onclick="goTo('about.html')">About Us</a>
+    <a onclick="goTo('product.html')">Product</a>
+    <a onclick="goTo('service.html')">Service</a>
+    <a onclick="goTo('contact.html')">Contact</a>
+    <a onclick="goTo('blog.html')">Blogs</a>
+  </nav>
+
+</header>
+
+<section class="add-hme">
+    <div class="hme-overlay">
+        <div class="hme-container">
+
+            <!-- LEFT CONTENT -->
+            <div class="hme-left">
+                <h1>Startup Tech<br>Product</h1>
+                <p>
+                    This speaks directly to what tech founders and engineers care about:
+                    speed, reliability, and growth
+                </p>
+            </div>
+
+            <!-- RIGHT ROBOT IMAGE -->
+            <div class="hme-right">
+                <img src="Images/b1499b4ade960bb6b1566f53d174c03484bd996f.jpg" alt="Robot">
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- START BUTTON + DOTTED ARROW + SOCIAL ICONS -->
+<section class="hme-bottom">
+    
+    <!-- Left Side: Button + Arrow -->
+    <div class="hme-bottom-left">
+        <button class="start-btn" onclick="window.location.href='about.html'">Let’s Start</button>
+        <img src="Images/arw.png" class="dotted-arrow" alt="arrow">
+    </div>
+
+
+    
+    <!-- Right Side: Social Icons -->
+    <div class="hme-bottom-right">
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+    </div>
+
+</section>
+
+
+
+<section class="why-choose">
+
+    <h2>Why Choose &nbsp; Us</h2>
+
+    <div class="why-items">
+
+        <div class="why-box">
+            <img src="Images/974bfff5b4907b4f90ef9bb4f6ca9db96add38b9.jpg" alt="Magnetic Charging Cable">
+            <p>Magnetic Charging Cable</p>
+        </div>
+
+        <div class="why-box">
+            <img src="Images/a80bef8f41e6bde888949172eb699ce2026f54e9.png" alt="Extra Silicon Strap">
+            <p>Extra Silicon Strap</p>
+        </div>
+
+        <div class="why-box">
+            <img src="Images/896a465f6071257dc194c98365f4b2600caceda5.png" alt="Quick Start Guide">
+            <p>Quick Start Guide</p>
+        </div>
+
+        <div class="why-box">
+            <img src="Images/8514094933a7afb6d8bf8872385ee9ef4ec1d321.png" alt="Fitness Tracker">
+            <p>Fitness Tracker</p>
+        </div>
+
+    </div>
+
+    <p class="why-desc">
+        Pulsex Pro Isn’t just a smartwatch– it's your personal coach, health monitor, 
+        and digital assistant all in one sleek device. Build for those who demand 
+        more from their tech, it helps you stay connected,
+    </p>
+
+</section>
+
+<section class="product-context">
+
+    <h2>Product In Context</h2>
+
+    <div class="context-row">
+
+        <img src="Images/5e6b41b30738eab91b2cff6699c2ab79a68a90b6.png" class="context-watch" alt="Xiaomi Watch S3">
+
+        <div class="context-card">
+            <h3>Xiaomi Watch S3 1.43” AMOLED Smartwatch</h3>
+            <p>
+                Features a 1.43” AMOLED display with 600nits brightness and 
+                sharp 326 ppi, ideal for crisp visuals in outdoor lighting.
+                Offers LTE connectivity, allowing for phone-free calls and data.
+            </p>
+        </div>
+
+    </div>
+<div class="context-row">
+
+    <img src="Images/d659981c17888bd07746f40fc728a85fa0d0a9d0.png"  class="context-watch" alt="Watch Back Image">
+
+<div class="context-card">
+        <h3>Xiaomi Watch S3 1.43” AMOLED Smartwatch</h3>
+
+        <p>
+            Packs a 520 mAh battery and adaptive refresh rate to balance performance 
+            and longevity. It's a feature-rich choice, especially if you want a 
+            stylish LTE-ready wearable.
+        </p>
+    </div>
+
+</div>
+</section>
+
+<!--Footer-->
+<footer class="footer">
+  <div class="footer-container">
+    
+    <!-- LEFT LOGO + NAME -->
+    <div class="footer-logo-section">
+      <img src="Images/footerlogo.png" alt="Tech Company Logo">
+      <h2>Tech Company</h2>
+    </div>
+
+    <!-- FOOTER COLUMNS -->
+    <div class="footer-columns">
+
+      <div class="footer-col">
+        <h3>Company</h3>
+        <p>About US</p>
+        <p>Services</p>
+        <p>Community</p>
+        <p>Testimonial</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Support</h3>
+        <p>Help Center</p>
+        <p>Webians</p>
+        <p>Feedback</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Links</h3>
+        <p>Course</p>
+        <p>Service</p>
+        <p>All in ond</p>
+      </div>
+
+      <div class="footer-col contact">
+        <h3>Contact US</h3>
+        <p> <i class="fa-solid fa-address-book"></i>+917789879034</p>
+        <p><i class="fa-solid fa-envelope"></i> nazer2000@gmail</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- SOCIAL ICONS -->
+  <div class="footer-social">
+    <i class="fa-brands fa-google"></i>
+    <i class="fa-brands fa-twitter"></i>
+    <i class="fa-brands fa-linkedin"></i>
+    <i class="fa-brands fa-facebook-square"></i>
+  </div>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+

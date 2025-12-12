@@ -1,0 +1,67 @@
+.oppobrands {
+    padding: 20px 40px;
+    font-family: 'Inika', serif;
+}
+
+.brand-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.brand-card {
+    background: #f5f5f5;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    width: 230px;
+}
+
+.brand-img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.brand-name {
+    font-size: 17px;
+    font-weight: 600;
+    margin: 5px 0;
+}
+
+.brand-price {
+    color: #00a100;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.add-btn {
+    background: #ffcf28;
+    border: none;
+    padding: 8px 15px;
+    font-size: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.color-row {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.color {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border:1px solid black;
+}
+
+.c1 { background: #000; }
+.c2 { background: #8ED8E5; }
+.c3 { background: #FF7878; }
+.c4 { background: #5A5A5A; }  /* dark gray */
+.c5 { background: #F5C8D4; }  /* pink */

@@ -1,0 +1,37 @@
+.featurebenefits {
+    width: 80%;
+    margin: 50px auto;
+}
+
+.fb-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    font-family: 'Inika', serif;
+    margin-bottom: 40px;
+}
+
+.fb-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+    justify-items: center;
+}
+
+.fb-card {
+    text-align: center;
+}
+
+.fb-card img {
+    width: 130px;
+    height: 130px;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.fb-card p {
+    margin-top: 12px;
+    font-size: 16px;
+    font-family: 'Inika', serif;
+}

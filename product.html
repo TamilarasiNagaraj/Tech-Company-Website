@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tech Company Website</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inika:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link href="style.css" rel="stylesheet">
+<link href="product.css" rel="stylesheet">
+</head>
+
+<body class="slide-in">
+
+<header class="header">
+
+  <div class="header-top">
+
+    <!-- LEFT SIDE: LOGO + COMPANY NAME -->
+    <div class="left-wrapper">
+      <img src="Images/logo1.png" class="logo">
+      <h2 class="company-name">Tech Company</h2>
+    </div>
+
+    <!-- SEARCH BAR (middle) -->
+    <div class="search-wrapper">
+       <input type="text" placeholder="Search For"  id="searchBox" onkeydown="checkEnter(event)">
+    
+       <i class="fa-solid fa-magnifying-glass"></i>
+
+    </div>
+
+    <!-- RIGHT SIDE: CART + BELL + REGISTER -->
+    <div class="right-wrapper">
+      <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-bell"></i>
+       <button class="register-btn" id="regBtn" onclick="changeToLogout()">Register</button>
+    <div class="dropdown" id="dropdownMenu">
+          <div class="dropdown-header">My Accounts</div>
+          <a href="mypersonal.html">Personal Information<i class="fa-solid fa-arrow-right-long"></i></a>
+    
+        </div>
+    </div>
+
+  </div>
+
+  <!-- NAVIGATION BELOW -->
+ <nav class="nav-links">
+    <a onclick="goTo('home.html')">Home</a>
+    <a onclick="goTo('about.html')">About Us</a>
+    <a onclick="goTo('product.html')">Product</a>
+    <a onclick="goTo('service.html')">Service</a>
+    <a onclick="goTo('contact.html')">Contact</a>
+    <a onclick="goTo('blog.html')">Blogs</a>
+  </nav>
+
+</header>
+
+<section class="product-section">
+    <h1 class="product-title">Categories</h1>
+
+    <div class="product-row">
+
+        <!-- MOBILE -->
+        <div class="product-card">
+            <img src="Images/68eefcab1a907c25952229a84967d550d072f516.jpg" class="product-img" onclick="window.location.href='allbrands.html'">
+
+            <div class="product-info">
+                <span class="product-name">Mobile</span>
+                <span class="product-price">$ 35000</span>
+            </div>
+
+            <div class="action-row">
+                <button class="buy-btn" onclick="window.location.href='buy.html'">Buy Now</button>
+
+                <span class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </span>
+            </div>
+        </div>
+
+        <!-- LAPTOP -->
+        <div class="product-card">
+            <img src="Images/391f1fd04c7431a1a34ffeed449f6fa86d41a3b9.jpg" class="product-img" onclick="window.location.href='allbrands.html'">
+
+            <div class="product-info">
+                <span class="product-name">Laptop</span>
+                <span class="product-price">$ 35000</span>
+            </div>
+
+            <div class="action-row">
+                <button class="buy-btn" onclick="window.location.href='buy.html'">Buy Now</button>
+
+                <span class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </span>
+            </div>
+        </div>
+
+        <!-- TABLET -->
+        <div class="product-card">
+            <img src="Images/430b9aa138eaac3df488b6e4b7b1c9d31585c3c9 (1).jpg" class="product-img" onclick="window.location.href='allbrands.html'">
+
+            <div class="product-info">
+                <span class="product-name">Tablet</span>
+                <span class="product-price">$ 35000</span>
+            </div>
+
+            <div class="action-row">
+                <button class="buy-btn" onclick="window.location.href='buy.html'">Buy Now</button>
+
+                <span class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </span>
+            </div>
+        </div>
+
+
+        
+    </div>
+    <!-- SECOND PRODUCT ROW -->
+<div class="product-row second-row">
+
+    <!-- HEADPHONES -->
+    <div class="product-card">
+        <img src="Images/Rectangle 199.png" class="product-img" onclick="window.location.href='allbrands.html'">
+
+        <div class="product-info">
+            <span class="product-name">Headphones</span>
+            <span class="product-price">$ 35000</span>
+        </div>
+
+        <div class="action-row">
+            <button class="buy-btn" onclick="window.location.href='buy.html'">Buy Now</button>
+
+            <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+        </div>
+    </div>
+
+    <!-- REFRIGERATOR -->
+    <div class="product-card">
+        <img src="Images/Rectangle 288.png" class="product-img" onclick="window.location.href='allbrands.html'">
+
+        <div class="product-info">
+            <span class="product-name">Refrigerator</span>
+            <span class="product-price">$ 35000</span>
+        </div>
+
+        <div class="action-row">
+            <button class="buy-btn" onclick="window.location.href='buy.html'">Buy Now</button>
+
+            <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+        </div>
+    </div>
+
+    <!-- WASHING MACHINE -->
+    <div class="product-card">
+        <img src="Images/Rectangle 201.png" class="product-img" onclick="window.location.href='allbrands.html'">
+
+        <div class="product-info">
+            <span class="product-name">Washing Machine</span>
+            <span class="product-price">$ 35000</span>
+        </div>
+
+        <div class="action-row">
+            <button class="buy-btn" onclick="window.location.href='buy.html'">Buy Now</button>
+
+            <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+        </div>
+    </div>
+
+</div>
+<!-- THIRD PRODUCT ROW -->
+<div class="product-row third-row">
+
+    <!-- WATCH -->
+    <div class="product-card">
+        <img src="Images/Rectangle 202.png" class="product-img" onclick="window.location.href='allbrands.html'">
+
+        <div class="product-info">
+            <span class="product-name">Watch</span>
+            <span class="product-price">$ 2000</span>
+        </div>
+
+        <div class="action-row">
+            <button class="buy-btn" onclick="window.location.href='buy.html'">Buy Now</button>
+
+            <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+        </div>
+    </div>
+
+    <!-- GAME MAUVES -->
+    <div class="product-card">
+        <img src="Images/Rectangle 203.png" class="product-img" onclick="window.location.href='allbrands.html'">
+
+        <div class="product-info">
+            <span class="product-name">Game Mauves</span>
+            <span class="product-price">$ 35000</span>
+        </div>
+
+        <div class="action-row">
+            <button class="buy-btn" onclick="window.location.href='buy.html'">Buy Now</button>
+
+            <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+        </div>
+    </div>
+
+    <!-- VACUUM CLEANER -->
+    <div class="product-card">
+        <img src="Images/Rectangle 204.png" class="product-img" onclick="window.location.href='allbrands.html'">
+
+        <div class="product-info">
+            <span class="product-name">R Vacuum Cleaner</span>
+            <span class="product-price">$ 35000</span>
+        </div>
+
+        <div class="action-row">
+            <button class="buy-btn" onclick="window.location.href='buy.html'">Buy Now</button>
+
+            <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+        </div>
+    </div>
+
+</div>
+<!-- FOURTH PRODUCT ROW -->
+<div class="product-row fourth-row">
+
+    <!-- MICROWAVES -->
+    <div class="product-card">
+        <img src="Images/Rectangle 205.png" class="product-img" onclick="window.location.href='allbrands.html'">
+
+        <div class="product-info">
+            <span class="product-name">Microwaves</span>
+            <span class="product-price">$ 35000</span>
+        </div>
+
+        <div class="action-row">
+            <button class="buy-btn" onclick="window.location.href='buy.html'">Buy Now</button>
+
+            <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+        </div>
+    </div>
+
+    <!-- COFFEE MAKER -->
+    <div class="product-card">
+        <img src="Images/Rectangle 206.png" class="product-img" onclick="window.location.href='allbrands.html'">
+
+        <div class="product-info">
+            <span class="product-name">Coffee Maker</span>
+            <span class="product-price">$ 35000</span>
+        </div>
+
+        <div class="action-row">
+            <button class="buy-btn" onclick="window.location.href='buy.html'">Buy Now</button>
+
+            <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+        </div>
+    </div>
+
+    <!-- DISHWASHER -->
+    <div class="product-card">
+        <img src="Images/Rectangle 207.png" class="product-img" onclick="window.location.href='allbrands.html'">
+
+        <div class="product-info">
+            <span class="product-name">Dishwasher</span>
+            <span class="product-price">$ 35000</span>
+        </div>
+
+        <div class="action-row">
+            <button class="buy-btn" onclick="window.location.href='buy.html'">Buy Now</button>
+
+            <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+        </div>
+    </div>
+</div>
+<!-- FIFTH PRODUCT ROW -->
+<div class="product-row fifth-row">
+
+    <!-- COOL AC -->
+    <div class="product-card">
+        <img src="Images/Rectangle 208.png" class="product-img" onclick="window.location.href='allbrands.html'">
+
+        <div class="product-info">
+            <span class="product-name">Cool Ac</span>
+            <span class="product-price">$ 35000</span>
+        </div>
+
+        <div class="action-row">
+            <button class="buy-btn" onclick="window.location.href='buy.html'">Buy Now</button>
+
+            <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+        </div>
+    </div>
+
+    <!-- BIG BLUETOOTH SPEAKER -->
+    <div class="product-card">
+        <img src="Images/Rectangle 209.png" class="product-img" onclick="window.location.href='allbrands.html'">
+
+        <div class="product-info">
+            <span class="product-name">Big Bluetooth <br> Speaker</span>
+            <span class="product-price">$ 35000</span>
+        </div>
+
+        <div class="action-row">
+            <button class="buy-btn" onclick="window.location.href='buy.html'">Buy Now</button>
+
+            <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+        </div>
+    </div>
+
+    <!-- POWER BANK -->
+    <div class="product-card">
+        <img src="Images/Rectangle 210.png" class="product-img" onclick="window.location.href='allbrands.html'">
+
+        <div class="product-info">
+            <span class="product-name">Power bank</span>
+            <span class="product-price">$ 35000</span>
+        </div>
+
+        <div class="action-row">
+            <button class="buy-btn" onclick="window.location.href='buy.html'">Buy Now</button>
+
+            <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+        </div>
+    </div>
+
+</div>
+<!-- SIXTH PRODUCT ROW -->
+<div class="product-row sixth-row">
+
+    <!-- AIR BUDS -->
+    <div class="product-card">
+        <img src="Images/Rectangle 211.png" class="product-img" onclick="window.location.href='allbrands.html'">
+
+        <div class="product-info">
+            <span class="product-name">Air Buds</span>
+            <span class="product-price">$ 35000</span>
+        </div>
+
+        <div class="action-row">
+            <button class="buy-btn" onclick="window.location.href='buy.html'">Buy Now</button>
+
+            <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+        </div>
+    </div>
+
+    <!-- CCTV CAMERA -->
+    <div class="product-card">
+        <img src="Images/Rectangle 200.png" class="product-img" onclick="window.location.href='allbrands.html'">
+
+        <div class="product-info">
+            <span class="product-name">CCTV Camara</span>
+            <span class="product-price">$ 35000</span>
+        </div>
+
+        <div class="action-row">
+            <button class="buy-btn" onclick="window.location.href='buy.html'">Buy Now</button>
+
+            <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+        </div>
+    </div>
+
+    <!-- MONITOR -->
+    <div class="product-card">
+        <img src="Images/Rectangle 212.png" class="product-img" onclick="window.location.href='allbrands.html'">
+
+        <div class="product-info">
+            <span class="product-name">Monitor</span>
+            <span class="product-price">$ 35000</span>
+        </div>
+
+        <div class="action-row">
+            <button class="buy-btn" onclick="window.location.href='buy.html'">Buy Now</button>
+
+            <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+        </div>
+    </div>
+
+</div>
+
+</section>
+
+
+
+
+
+<!--Footer-->
+<footer class="footer">
+  <div class="footer-container">
+    
+    <!-- LEFT LOGO + NAME -->
+    <div class="footer-logo-section">
+      <img src="Images/footerlogo.png" alt="Tech Company Logo">
+      <h2>Tech Company</h2>
+    </div>
+
+    <!-- FOOTER COLUMNS -->
+    <div class="footer-columns">
+
+      <div class="footer-col">
+        <h3>Company</h3>
+        <p>About US</p>
+        <p>Services</p>
+        <p>Community</p>
+        <p>Testimonial</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Support</h3>
+        <p>Help Center</p>
+        <p>Webians</p>
+        <p>Feedback</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Links</h3>
+        <p>Course</p>
+        <p>Service</p>
+        <p>All in ond</p>
+      </div>
+
+      <div class="footer-col contact">
+        <h3>Contact US</h3>
+        <p> <i class="fa-solid fa-address-book"></i>+917789879034</p>
+        <p><i class="fa-solid fa-envelope"></i> nazer2000@gmail</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- SOCIAL ICONS -->
+  <div class="footer-social">
+    <i class="fa-brands fa-google"></i>
+    <i class="fa-brands fa-twitter"></i>
+    <i class="fa-brands fa-linkedin"></i>
+    <i class="fa-brands fa-facebook-square"></i>
+  </div>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

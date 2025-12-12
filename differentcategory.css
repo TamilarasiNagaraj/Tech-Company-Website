@@ -1,0 +1,45 @@
+.differentcategory {
+    width: 100%;
+    margin: 50px auto;
+}
+
+.dc-title {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+    font-family: 'Inika', serif;
+    margin-bottom: 40px;
+}
+
+.dc-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    text-align: center;
+    gap: 40px;
+    width: 85%;
+    margin: auto;
+}
+
+.dc-card p {
+    margin-top: 12px;
+    font-size: 16px;
+    font-family: 'Inika', serif;
+}
+
+.dc-img-circle {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    background: #e6e6e6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+
+.dc-img-circle img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}

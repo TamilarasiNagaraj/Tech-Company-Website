@@ -1,0 +1,67 @@
+/* PRODUCT PAGE TITLE */
+.product-title {
+    font-family: 'Inika', serif;
+    font-size: 52px;
+    font-weight: 700;
+    margin-top: 60px;
+    margin-left: 60px;
+}
+
+/* PRODUCT GRID ROW */
+.product-row {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* PRODUCT CARD */
+.product-card {
+    width: 300px;
+    text-align: center;
+    font-family: 'Poppins', serif;
+}
+
+/* PRODUCT IMAGE */
+.product-img {
+    width: 300px;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+/* NAME + PRICE */
+.product-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 27px;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+/* BUTTON + STARS ROW */
+.action-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* BUY BUTTON */
+.buy-btn {
+    background: #18b82e;
+    color: white;
+    border: none;
+    padding: 9px 19px;
+    border-radius: 6px;
+    font-size: 27px;
+    cursor: pointer;
+    font-family: 'Inika', serif;
+}
+
+/* STAR STYLE */
+.stars i {
+    color: gold;
+    font-size: 20px;
+    margin-right: 2px;
+}

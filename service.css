@@ -1,0 +1,100 @@
+
+.service-title {
+  font-family: 'Inika', serif;
+  font-size: 80px;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 60px;
+  margin-bottom: 20px;
+}
+
+.service-subtitle {
+  font-family: 'Inika', serif;
+  font-size: 32px;
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 90px;
+}
+
+.service-box {
+  width: 50%;
+  background: #d79cf4;   /* Purple background */
+  margin: auto;
+  padding: 45px;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  height: 180px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.service-box img {
+  width: 260px;
+}
+
+.service-box h2 {
+  font-family: 'Inika', serif;
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.service-box ol {
+  font-size: 19px;
+  line-height: 34px;
+  font-family: 'Inika', serif;
+  padding-left: 20px;
+}
+.service-card {
+  width: 50%;
+  margin: 60px auto;
+  padding: 45px;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  height:180px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.service-card img {
+  width: 260px;
+  border-radius: 50%;
+}
+
+.service-card h2 {
+  font-family: 'Inika', serif;
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.service-card p,
+.service-card ul {
+  font-size: 19px;
+  font-family: 'Inika', serif;
+  line-height: 32px;
+}
+
+/* COLOR VARIANTS */
+.orange-card {
+  background: #f4a24f;
+}
+
+.blue-card {
+  background: #6ab3ac;
+}
+.card-content ol{
+    color: white;
+    font-size: 18px;
+    font-family: 'Inika', serif;
+}
+.card-content p{
+    color: black;
+    font-size: 18px;
+    font-family: 'Inika', serif;
+}
+.pink-card {
+    background: #efb1b1; /* soft pink */
+}

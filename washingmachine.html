@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tech Company Website</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inika:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link href="style.css" rel="stylesheet">
+<link href="washingmachine.css" rel="stylesheet">
+</head>
+
+<body class="slide-in">
+
+<header class="header">
+
+  <div class="header-top">
+
+    <!-- LEFT SIDE: LOGO + COMPANY NAME -->
+    <div class="left-wrapper">
+      <img src="Images/logo1.png" class="logo">
+      <h2 class="company-name">Tech Company</h2>
+    </div>
+
+    <!-- SEARCH BAR (middle) -->
+    <div class="search-wrapper">
+       <input type="text" placeholder="Search For"  id="searchBox" onkeydown="checkEnter(event)">
+    
+       <i class="fa-solid fa-magnifying-glass"></i>
+
+    </div>
+
+    <!-- RIGHT SIDE: CART + BELL + REGISTER -->
+    <div class="right-wrapper">
+      <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-bell"></i>
+       <button class="register-btn" id="regBtn" onclick="changeToLogout()">Register</button>
+       <div class="dropdown" id="dropdownMenu">
+          <div class="dropdown-header">My Accounts</div>
+          <a href="mypersonal.html">Personal Information<i class="fa-solid fa-arrow-right-long"></i></a>
+    
+        </div>
+    </div>
+
+  </div>
+
+  <!-- NAVIGATION BELOW -->
+  <nav class="nav-links">
+    <a onclick="goTo('home.html')">Home</a>
+    <a onclick="goTo('about.html')">About Us</a>
+    <a onclick="goTo('product.html')">Product</a>
+    <a onclick="goTo('service.html')">Service</a>
+    <a onclick="goTo('contact.html')">Contact</a>
+    <a onclick="goTo('blog.html')">Blogs</a>
+  </nav>
+
+</header>
+
+
+
+<h1 class="main-title">Washing Machine</h1>
+
+<!-- ================= SAMSUNG ================= -->
+<h2 class="brand-title">Samsung</h2>
+
+<div class="product-row">
+
+    <!-- CARD 1 -->
+    <div class="product-card">
+        <img src="images/Rectangle 237.png" class="product-img">
+
+        <p class="type">Front Load</p>
+        <h3 class="price">$28000</h3>
+
+        <div class="colors">
+            <span class="dot blue"></span>
+        </div>
+
+        <button class="add-btn" onclick="window.location.href='proceed.html'">Add To Card</button>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="product-card">
+        <img src="images/Rectangle 238.png" class="product-img">
+
+        <p class="type">Top Load</p>
+        <h3 class="price">$30000</h3>
+
+        <div class="colors">
+            <span class="dot teal"></span>
+            <span class="dot green"></span>
+            <span class="dot grey"></span>
+        </div>
+
+        <button class="add-btn" onclick="window.location.href='proceed.html'">Add To Card</button>
+    </div>
+
+</div>
+
+
+<!-- ================= OLG ================= -->
+<h2 class="brand-title">OLG</h2>
+
+<div class="product-row">
+
+    <!-- CARD 3 -->
+    <div class="product-card">
+        <img src="images/Rectangle 277.png" class="product-img">
+
+        <p class="type">Front Load</p>
+        <h3 class="price">$29990</h3>
+
+        <div class="colors">
+            <span class="dot blue"></span>
+            <span class="dot teal"></span>
+            <span class="dot green"></span>
+        </div>
+
+        <button class="add-btn" onclick="window.location.href='proceed.html'">Add To Card</button>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="product-card">
+        <img src="images/Rectangle 278.png" class="product-img">
+
+        <p class="type">Top Load</p>
+        <h3 class="price">$32990</h3>
+
+        <div class="colors">
+            <span class="dot teal"></span>
+            <span class="dot grey"></span>
+            <span class="dot blue"></span>
+        </div>
+
+        <button class="add-btn" onclick="window.location.href='proceed.html'">Add To Card</button>
+    </div>
+
+</div>
+
+<!-- ================= WHIRLPOOL ================= -->
+<h2 class="brand-title">Whirlpool</h2>
+
+<div class="product-row">
+
+    <!-- CARD 1 -->
+    <div class="product-card">
+        <img src="images/Rectangle 295.png" class="product-img">
+
+        <p class="type">Front Load</p>
+        <h3 class="price">$34590</h3>
+
+        <div class="colors">
+            <span class="dot red"></span>
+            <span class="dot teal"></span>
+            <span class="dot blue"></span>
+            <span class="dot grey"></span>
+        </div>
+
+        <button class="add-btn" onclick="window.location.href='proceed.html'">Add To Card</button>
+
+        
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="product-card">
+        <img src="images/Rectangle 280.png" class="product-img">
+
+        <p class="type">Top Load</p>
+        <h3 class="price">38990</h3>
+
+        <div class="colors">
+            <span class="dot red"></span>
+            <span class="dot teal"></span>
+            <span class="dot blue"></span>
+            <span class="dot grey"></span>
+        </div>
+
+        <button class="add-btn" onclick="window.location.href='proceed.html'">Add To Card</button>
+    </div>
+
+</div>
+
+
+<!-- ================= PANASONIC ================= -->
+<h2 class="brand-title">Panasonic</h2>
+
+<div class="product-row">
+
+    <!-- CARD 3 -->
+    <div class="product-card">
+        <img src="images/Rectangle 281.png" class="product-img">
+
+        <p class="type">Front Load</p>
+        <h3 class="price">$28990</h3>
+
+        <div class="colors">
+            <span class="dot teal"></span>
+            <span class="dot blue"></span>
+            <span class="dot grey"></span>
+        </div>
+
+        <button class="add-btn" onclick="window.location.href='proceed.html'">Add To Card</button>
+
+       
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="product-card">
+        <img src="images/Rectangle 250.png" class="product-img">
+
+        <p class="type">Top Load</p>
+        <h3 class="price">$29990</h3>
+
+        <div class="colors">
+            <span class="dot grey"></span>
+            <span class="dot yellow"></span>
+            <span class="dot teal"></span>
+        </div>
+
+        <button class="add-btn" onclick="window.location.href='proceed.html'">Add To Card</button>
+    </div>
+
+</div>
+
+
+<br>
+
+<!--Footer-->
+<footer class="footer">
+  <div class="footer-container">
+    
+    <!-- LEFT LOGO + NAME -->
+    <div class="footer-logo-section">
+      <img src="Images/footerlogo.png" alt="Tech Company Logo">
+      <h2>Tech Company</h2>
+    </div>
+
+    <!-- FOOTER COLUMNS -->
+    <div class="footer-columns">
+
+      <div class="footer-col">
+        <h3>Company</h3>
+        <p>About US</p>
+        <p>Services</p>
+        <p>Community</p>
+        <p>Testimonial</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Support</h3>
+        <p>Help Center</p>
+        <p>Webians</p>
+        <p>Feedback</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Links</h3>
+        <p>Course</p>
+        <p>Service</p>
+        <p>All in ond</p>
+      </div>
+
+      <div class="footer-col contact">
+        <h3>Contact US</h3>
+        <p> <i class="fa-solid fa-address-book"></i>+917789879034</p>
+        <p><i class="fa-solid fa-envelope"></i> nazer2000@gmail</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- SOCIAL ICONS -->
+  <div class="footer-social">
+    <i class="fa-brands fa-google"></i>
+    <i class="fa-brands fa-twitter"></i>
+    <i class="fa-brands fa-linkedin"></i>
+    <i class="fa-brands fa-facebook-square"></i>
+  </div>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

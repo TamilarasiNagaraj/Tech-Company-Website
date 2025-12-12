@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tech Company Website</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inika:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link href="style.css" rel="stylesheet">
+<link href="vivobrands.css" rel="stylesheet">
+</head>
+
+<body class="slide-in">
+
+<header class="header">
+
+  <div class="header-top">
+
+    <!-- LEFT SIDE: LOGO + COMPANY NAME -->
+    <div class="left-wrapper">
+      <img src="Images/logo1.png" class="logo">
+      <h2 class="company-name">Tech Company</h2>
+    </div>
+
+    <!-- SEARCH BAR (middle) -->
+    <div class="search-wrapper">
+       <input type="text" placeholder="Search For"  id="searchBox" onkeydown="checkEnter(event)">
+    
+       <i class="fa-solid fa-magnifying-glass"></i>
+
+    </div>
+
+    <!-- RIGHT SIDE: CART + BELL + REGISTER -->
+    <div class="right-wrapper">
+      <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-bell"></i>
+       <button class="register-btn" id="regBtn" onclick="changeToLogout()">Register</button>
+  <div class="dropdown" id="dropdownMenu">
+          <div class="dropdown-header">My Accounts</div>
+          <a href="mypersonal.html">Personal Information<i class="fa-solid fa-arrow-right-long"></i></a>
+    
+        </div>
+
+    </div>
+
+  </div>
+
+  <!-- NAVIGATION BELOW -->
+ <nav class="nav-links">
+    <a onclick="goTo('home.html')">Home</a>
+    <a onclick="goTo('about.html')">About Us</a>
+    <a onclick="goTo('product.html')">Product</a>
+    <a onclick="goTo('service.html')">Service</a>
+    <a onclick="goTo('contact.html')">Contact</a>
+    <a onclick="goTo('blog.html')">Blogs</a>
+  </nav>
+
+</header>
+
+<h2 class="brand-title" style="margin-left: 60px; padding-top: 20px; font-size: 30px;">Vivo Brands</h2>
+
+<section class="vivobrands">
+    <div class="brand-grid">
+
+        <!-- CARD 1 -->
+        <div class="brand-card">
+            <div class="img-box">
+                <img src="Images/Ellipse 76.png" class="brand-img">
+            </div>
+
+            <div class="row name-stars">
+                <h3 class="product-name">Vivo Y300</h3>
+                <div class="stars">★★★★★</div>
+            </div>
+
+            <p class="product-price">$37999</p>
+
+            <div class="row btn-colors">
+                <button class="btn-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+                <div class="color-dots">
+                    <span class="dot brown"></span>
+                    <span class="dot gold"></span>
+                    <span class="dot aqua"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="brand-card">
+            <div class="img-box">
+                <img src="Images/Ellipse 89.png" class="brand-img">
+            </div>
+
+            <div class="row name-stars">
+                <h3 class="product-name">Vivo Y39</h3>
+                <div class="stars">★★★★★</div>
+            </div>
+
+            <p class="product-price">$19000</p>
+
+            <div class="row btn-colors">
+                <button class="btn-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+                <div class="color-dots">
+                    <span class="dot teal"></span>
+                    <span class="dot black"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="brand-card">
+            <div class="img-box">
+                <img src="Images/Ellipse 120.png" class="brand-img">
+            </div>
+
+            <div class="row name-stars">
+                <h3 class="product-name">Vivo Y19</h3>
+                <div class="stars">★★★★★</div>
+            </div>
+
+            <p class="product-price">$12900</p>
+
+            <div class="row btn-colors">
+                <button class="btn-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+                <div class="color-dots">
+                    <span class="dot teal"></span>
+                    <span class="dot black"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="brand-card">
+            <div class="img-box">
+                <img src="Images/Ellipse 121.png" class="brand-img">
+            </div>
+
+            <div class="row name-stars">
+                <h3 class="product-name">Vivo X200</h3>
+                <div class="stars">★★★★★</div>
+            </div>
+
+            <p class="product-price">$34000</p>
+
+            <div class="row btn-colors">
+                <button class="btn-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+                <div class="color-dots">
+                    <span class="dot pink"></span>
+                    <span class="dot blue"></span>
+                    <span class="dot black"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="brand-card">
+            <div class="img-box">
+                <img src="Images/Ellipse 92.png" class="brand-img">
+            </div>
+
+            <div class="row name-stars">
+                <h3 class="product-name">Vivo Y50e</h3>
+                <div class="stars">★★★★★</div>
+            </div>
+
+            <p class="product-price">$31000</p>
+
+            <div class="row btn-colors">
+                <button class="btn-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+                <div class="color-dots">
+                    <span class="dot maroon"></span>
+                    <span class="dot aqua"></span>
+                    <span class="dot grey"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 6 -->
+        <div class="brand-card">
+            <div class="img-box">
+                <img src="Images/Ellipse 93.png" class="brand-img">
+            </div>
+
+            <div class="row name-stars">
+                <h3 class="product-name">Vivo Y300</h3>
+                <div class="stars">★★★★★</div>
+            </div>
+
+            <p class="product-price">$21000</p>
+
+            <div class="row btn-colors">
+                <button class="btn-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+                <div class="color-dots">
+                    <span class="dot green"></span>
+                    <span class="dot brown"></span>
+                    <span class="dot teal"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 7 -->
+        <div class="brand-card">
+            <div class="img-box">
+                <img src="Images/Ellipse 94.png" class="brand-img">
+            </div>
+
+            <div class="row name-stars">
+                <h3 class="product-name">Vivo X100</h3>
+                <div class="stars">★★★★★</div>
+            </div>
+
+            <p class="product-price">$54000</p>
+
+            <div class="row btn-colors">
+                <button class="btn-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+                <div class="color-dots">
+                    <span class="dot brown"></span>
+                    <span class="dot blue"></span>
+                    <span class="dot grey"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 8 -->
+        <div class="brand-card">
+            <div class="img-box">
+                <img src="Images/Ellipse 95.png" class="brand-img">
+            </div>
+
+            <div class="row name-stars">
+                <h3 class="product-name">Vivo V5g</h3>
+                <div class="stars">★★★★★</div>
+            </div>
+
+            <p class="product-price">$38999</p>
+
+            <div class="row btn-colors">
+                <button class="btn-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+                <div class="color-dots">
+                    <span class="dot blue"></span>
+                    <span class="dot pink"></span>
+                    <span class="dot black"></span>
+                </div>
+            </div>
+        </div>
+
+
+<!-- ================= NEW 8 MODELS (also corrected) ================= -->
+
+<!-- CARD 9 -->
+<div class="brand-card">
+    <div class="img-box">
+        <img src="Images/Ellipse 96.png" class="brand-img">
+    </div>
+
+    <div class="row name-stars">
+        <h3 class="product-name">Vivo V40</h3>
+        <div class="stars">★★★★★</div>
+    </div>
+
+    <p class="product-price">$34000</p>
+
+    <div class="row btn-colors">
+        <button class="btn-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+        <div class="color-dots">
+            <span class="dot teal"></span>
+            <span class="dot brown"></span>
+            <span class="dot grey"></span>
+        </div>
+    </div>
+</div>
+
+<!-- CARD 10 -->
+<div class="brand-card">
+    <div class="img-box">
+        <img src="Images/Ellipse 97.png" class="brand-img">
+    </div>
+
+    <div class="row name-stars">
+        <h3 class="product-name">Vivo Y29</h3>
+        <div class="stars">★★★★★</div>
+    </div>
+
+    <p class="product-price">$17000</p>
+
+    <div class="row btn-colors">
+        <button class="btn-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+        <div class="color-dots">
+            <span class="dot aqua"></span>
+            <span class="dot teal"></span>
+            <span class="dot black"></span>
+        </div>
+    </div>
+</div>
+
+<!-- CARD 11 -->
+<div class="brand-card">
+    <div class="img-box">
+        <img src="Images/Ellipse 98.png" class="brand-img">
+    </div>
+
+    <div class="row name-stars">
+        <h3 class="product-name">Vivo V30</h3>
+        <div class="stars">★★★★★</div>
+    </div>
+
+    <p class="product-price">$34000</p>
+
+    <div class="row btn-colors">
+        <button class="btn-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+        <div class="color-dots">
+            <span class="dot grey"></span>
+            <span class="dot green"></span>
+            <span class="dot aqua"></span>
+        </div>
+    </div>
+</div>
+
+<!-- CARD 12 -->
+<div class="brand-card">
+    <div class="img-box">
+        <img src="Images/Ellipse 99.png" class="brand-img">
+    </div>
+
+    <div class="row name-stars">
+        <h3 class="product-name">Vivo Y27</h3>
+        <div class="stars">★★★★★</div>
+    </div>
+
+    <p class="product-price">$12000</p>
+
+    <div class="row btn-colors">
+        <button class="btn-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+        <div class="color-dots">
+            <span class="dot teal"></span>
+            <span class="dot aqua"></span>
+            <span class="dot purple"></span>
+        </div>
+    </div>
+</div>
+
+<!-- CARD 13 -->
+<div class="brand-card">
+    <div class="img-box">
+        <img src="Images/Ellipse 100.png" class="brand-img">
+    </div>
+
+    <div class="row name-stars">
+        <h3 class="product-name">Vivo T3x</h3>
+        <div class="stars">★★★★★</div>
+    </div>
+
+    <p class="product-price">$11999</p>
+
+    <div class="row btn-colors">
+        <button class="btn-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+        <div class="color-dots">
+            <span class="dot maroon"></span>
+            <span class="dot grey"></span>
+            <span class="dot aqua"></span>
+        </div>
+    </div>
+</div>
+
+<!-- CARD 14 -->
+<div class="brand-card">
+    <div class="img-box">
+        <img src="Images/Ellipse 101.png" class="brand-img">
+    </div>
+
+    <div class="row name-stars">
+        <h3 class="product-name">Vivo X Folds</h3>
+        <div class="stars">★★★★★</div>
+    </div>
+
+    <p class="product-price">$1,40,999</p>
+
+    <div class="row btn-colors">
+        <button class="btn-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+        <div class="color-dots">
+            <span class="dot blue"></span>
+            <span class="dot aqua"></span>
+            <span class="dot green"></span>
+        </div>
+    </div>
+</div>
+
+<!-- CARD 15 -->
+<div class="brand-card">
+    <div class="img-box">
+        <img src="Images/Ellipse 102.png" class="brand-img">
+    </div>
+
+    <div class="row name-stars">
+        <h3 class="product-name">Vivo T4x</h3>
+        <div class="stars">★★★★★</div>
+    </div>
+
+    <p class="product-price">$14600</p>
+
+    <div class="row btn-colors">
+        <button class="btn-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+        <div class="color-dots">
+            <span class="dot teal"></span>
+            <span class="dot maroon"></span>
+            <span class="dot grey"></span>
+        </div>
+    </div>
+</div>
+
+<!-- CARD 16 -->
+<div class="brand-card">
+    <div class="img-box">
+        <img src="Images/Ellipse 103.png" class="brand-img">
+    </div>
+
+    <div class="row name-stars">
+        <h3 class="product-name">Vivo V20</h3>
+        <div class="stars">★★★★★</div>
+    </div>
+
+    <p class="product-price">$27990</p>
+
+    <div class="row btn-colors">
+        <button class="btn-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+        <div class="color-dots">
+            <span class="dot aqua"></span>
+            <span class="dot teal"></span>
+            <span class="dot pink"></span>
+        </div>
+    </div>
+</div>
+
+</div>
+</section>
+<br>
+<br>
+
+
+
+<!--Footer-->
+<footer class="footer">
+  <div class="footer-container">
+    
+    <!-- LEFT LOGO + NAME -->
+    <div class="footer-logo-section">
+      <img src="Images/footerlogo.png" alt="Tech Company Logo">
+      <h2>Tech Company</h2>
+    </div>
+
+    <!-- FOOTER COLUMNS -->
+    <div class="footer-columns">
+
+      <div class="footer-col">
+        <h3>Company</h3>
+        <p>About US</p>
+        <p>Services</p>
+        <p>Community</p>
+        <p>Testimonial</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Support</h3>
+        <p>Help Center</p>
+        <p>Webians</p>
+        <p>Feedback</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Links</h3>
+        <p>Course</p>
+        <p>Service</p>
+        <p>All in ond</p>
+      </div>
+
+      <div class="footer-col contact">
+        <h3>Contact US</h3>
+        <p> <i class="fa-solid fa-address-book"></i>+917789879034</p>
+        <p><i class="fa-solid fa-envelope"></i> nazer2000@gmail</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- SOCIAL ICONS -->
+  <div class="footer-social">
+    <i class="fa-brands fa-google"></i>
+    <i class="fa-brands fa-twitter"></i>
+    <i class="fa-brands fa-linkedin"></i>
+    <i class="fa-brands fa-facebook-square"></i>
+  </div>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

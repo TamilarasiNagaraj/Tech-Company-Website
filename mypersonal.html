@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tech Company Website</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inika:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link href="style.css" rel="stylesheet">
+<style>
+     .dropdown {
+      position: absolute;
+      top: 160px;
+      margin-right: 0;
+      
+      background: #fff;
+     
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+      
+      display: none;
+      z-index: 50;
+      opacity: 0;
+      transform: translateY(-10px);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    .dropdown.active {
+      display: block;
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .dropdown::before {
+      content: "";
+      position: absolute;
+      top: -8px;
+      right: 25px;
+      border-width: 8px;
+      border-style: solid;
+      border-color: transparent transparent #fff transparent;
+    }
+
+    .dropdown-header {
+      font-weight: 700;
+      padding: 16px 15px;
+      border-bottom: 1px solid #ccc;
+  font-size: 20px;
+    }
+
+    .dropdown a {
+      display: block;
+      padding: 10px 15px;
+      text-decoration: none;
+      color: #000;
+      font-size: 18px;
+    }
+   /* ---- HEADER ---- */
+    .account-header {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      margin-top: 40px;
+      margin-bottom: 40px;
+    }
+
+    .account-header h2 {
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    .profile-pic1 {
+      position: absolute;
+      right: 200px;
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    /* ---- LAYOUT ---- */
+    .account-container {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 100px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* ---- LEFT SIDEBAR ---- */
+    .sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+    }
+
+    .sidebar button {
+      width: 260px;
+      padding: 23px;
+      font-size: 18px;
+      font-weight: 600;
+      border-radius: 10px;
+      border: 1px solid #080808;
+      background: #fff;
+      box-shadow: 2px 3px 3px rgba(0, 0, 0, 0.2);
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .sidebar button.active {
+      background-color: #0acf3c;
+      color: #fff;
+       border: 1px solid #080808;
+    }
+
+    .sidebar button:hover:not(.active) {
+      background-color: #f2f2f2;
+    }
+
+    /* ---- RIGHT FORM SECTION ---- */
+    .account-form {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .form-row {
+      display: flex;
+      gap: 30px;
+    }
+
+    .form-group {
+      flex: 1;
+    }
+
+    label {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 15px;
+      border-radius: 10px;
+      border: none;
+      background-color: #0acf3c;
+      color: #fff;
+      font-size: 16px;
+      outline: none;
+      border: 1px solid #080808;
+      box-shadow: 2px 3px 3px rgba(0, 0, 0, 0.2);
+    }
+
+    input::placeholder {
+      color: #b9b4b4;
+    }
+
+.form-group1 button{
+ background-color: #0acf3c;
+width: 260px;
+      padding: 18px;
+      font-size: 18px;
+
+      border-radius: 10px;
+      border: 1px solid #080808;
+     color: white;
+      box-shadow: 2px 3px 3px rgba(0, 0, 0, 0.2);
+      cursor: pointer;
+      transition: all 0.3s ease;
+
+
+}
+
+
+</style>
+</head>
+
+<body class="slide-in">
+
+<header class="header">
+
+  <div class="header-top">
+
+    <!-- LEFT SIDE: LOGO + COMPANY NAME -->
+    <div class="left-wrapper">
+      <img src="Images/logo1.png" class="logo">
+      <h2 class="company-name">Tech Company</h2>
+    </div>
+
+    <!-- SEARCH BAR (middle) -->
+    <div class="search-wrapper">
+    <input type="text" placeholder="Search For"  id="searchBox" onkeydown="checkEnter(event)">
+    
+       <i class="fa-solid fa-magnifying-glass"></i>
+
+    </div>
+
+    <!-- RIGHT SIDE: CART + BELL + REGISTER -->
+    <div class="right-wrapper">
+      <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-bell"></i>
+       <button class="register-btn" id="regBtn" onclick="changeToLogout()">Register</button>
+    <div class="dropdown" id="dropdownMenu">
+          <div class="dropdown-header">My Accounts</div>
+          <a href="mypersonal.html">Personal Information<i class="fa-solid fa-arrow-right-long"></i></a>
+    
+        </div>
+      </div>
+
+  </div>
+
+  <!-- NAVIGATION BELOW -->
+  <nav class="nav-links">
+    <a onclick="goTo('home.html')">Home</a>
+    <a onclick="goTo('about.html')">About Us</a>
+    <a onclick="goTo('product.html')">Product</a>
+    <a onclick="goTo('service.html')">Service</a>
+    <a onclick="goTo('contact.html')">Contact</a>
+    <a onclick="goTo('blog.html')">Blogs</a>
+  </nav>
+
+</header>
+
+<!-- HEADER -->
+  <div class="account-header">
+    <h2>My Account</h2>
+
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="account-container">
+    <!-- LEFT SIDE -->
+    <div class="sidebar">
+     <a href="Logout.html"><button class="active">Logout</button></a> 
+     
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="account-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" />
+        </div><br>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>E-mail</label>
+        <input type="email" placeholder="Enter your e-mail" />
+      </div>
+
+      <div class="form-group">
+        <label>Phone</label>
+        <input type="text" />
+      </div>
+
+      <div class="form-group">
+        <label>Gender</label>
+        <input type="text" />
+      </div>
+<div class="form-group1">
+
+    <button>Update Change</button>
+</div>
+      
+    </div>
+  </div>
+<br>
+
+<!--Footer-->
+<footer class="footer">
+  <div class="footer-container">
+    
+    <!-- LEFT LOGO + NAME -->
+    <div class="footer-logo-section">
+      <img src="Images/footerlogo.png" alt="Tech Company Logo">
+      <h2>Tech Company</h2>
+    </div>
+
+<!-- FOOTER COLUMNS -->
+    <div class="footer-columns">
+
+      <div class="footer-col">
+        <h3>Company</h3>
+        <p>About US</p>
+        <p>Services</p>
+        <p>Community</p>
+        <p>Testimonial</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Support</h3>
+        <p>Help Center</p>
+        <p>Webians</p>
+        <p>Feedback</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Links</h3>
+        <p>Course</p>
+        <p>Service</p>
+        <p>All in ond</p>
+      </div>
+
+      <div class="footer-col contact">
+        <h3>Contact US</h3>
+        <p> <i class="fa-solid fa-address-book"></i>+917789879034</p>
+        <p><i class="fa-solid fa-envelope"></i> nazer2000@gmail</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- SOCIAL ICONS -->
+  <div class="footer-social">
+    <i class="fa-brands fa-google"></i>
+    <i class="fa-brands fa-twitter"></i>
+    <i class="fa-brands fa-linkedin"></i>
+    <i class="fa-brands fa-facebook-square"></i>
+  </div>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

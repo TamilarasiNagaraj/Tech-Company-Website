@@ -1,0 +1,109 @@
+.vivobrands {
+    width: 80%;
+    padding: 20px 0;
+    margin-left: 130px;
+}
+
+.brand-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+/* Card */
+.brand-card {
+    background: #e8e8e8;
+    padding: 18px;
+    width: 200px;
+    border-radius: 12px;
+    margin: auto;
+    transition: .2s;
+}
+
+/* Image */
+.img-box {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.brand-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Rows */
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Name + price */
+.product-name {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+
+/* Button */
+.btn-cart {
+    background: #ffc400;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* Color dots */
+.color-dots {
+    display: flex;
+  
+}
+
+.dot {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 1px solid black;
+}
+
+.brown { background:#5a3e2b; }
+.gold { background:#d4b200; }
+.aqua { background:#76ddd1; }
+.grey { background:#555; }
+.black { background:#000; }
+.blue { background:#3f51b5; }
+.pink { background:#ffb3c6; }
+.teal { background:#009688; }
+.green { background:#34a853; }
+.maroon { background:#7a1f2d; }
+.stars-price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 4px 0 8px 0;
+}
+
+.name-stars {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5px 0;
+}
+
+.stars {
+    color: gold;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.product-price {
+    
+    font-size: 15px;
+    font-weight: 700;
+    padding-left: 140px;
+}

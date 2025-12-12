@@ -1,0 +1,89 @@
+.main-title {
+    font-size: 35px;
+    font-weight: bold;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.brand-title {
+    text-align: left;
+    margin-left: 350px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.product-row {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin: 20px 0 40px 0;
+}
+
+.product-card {
+    width: 260px;
+    background: #f3f3f3;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0px 0px 5px #ccc;
+    text-align: left;
+}
+
+.product-img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.type {
+    margin: 8px 0 3px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.price {
+    font-size: 20px;
+    margin: 5px 0;
+}
+
+.colors {
+    display: flex;
+    gap: 8px;
+    margin: 10px 0;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.blue { background: #4C82E6; }
+.teal { background: #4BB7A8; }
+.green { background: #1B8F4B; }
+.grey { background: #6F6F6F; }
+
+.add-btn {
+    background: #FFD500;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* Make price + button in one row */
+.product-card {
+    position: relative;
+}
+
+/* Wrap price + button */
+.price {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+/* Move Add to Cart button to right side */
+.add-btn {
+    float: right;
+    margin-top: -35px;   /* Moves button up near price */
+}

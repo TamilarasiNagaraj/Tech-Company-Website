@@ -1,0 +1,76 @@
+.about-box {
+    width: 90%;
+    margin: 60px auto;
+    background: #dda2f4;
+    padding: 40px;
+   
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-image img {
+    width: 330px;
+    height: 330px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-name {
+    font-family: 'Inika', serif;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.about-text {
+    font-family: 'Inika', serif;
+    font-size: 25px;
+    line-height: 32px;
+    color: #111;
+    text-align: justify;
+}
+/* Color variations */
+.about-orange {
+    background: #f8b574;   /* light orange */
+}
+
+.about-yellow {
+    background: #ecff54;   /* light yellow-green */
+}
+
+/* Same core box style */
+.about-box {
+    width: 90%;
+    margin: 50px auto;
+    padding: 40px;
+   
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-image img {
+    width: 330px;
+    height: 330px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-name {
+    font-family: 'Inika', serif;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-align: center;
+}
+

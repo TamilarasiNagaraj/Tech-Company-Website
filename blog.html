@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tech Company Website</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inika:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link href="style.css" rel="stylesheet">
+</head>
+
+<body class="slide-in">
+
+<header class="header">
+
+  <div class="header-top">
+
+    <!-- LEFT SIDE: LOGO + COMPANY NAME -->
+    <div class="left-wrapper">
+      <img src="Images/logo1.png" class="logo">
+      <h2 class="company-name">Tech Company</h2>
+    </div>
+
+    <!-- SEARCH BAR (middle) -->
+    <div class="search-wrapper">
+      <input type="text" placeholder="Search For"  id="searchBox" onkeydown="checkEnter(event)">
+    
+       <i class="fa-solid fa-magnifying-glass"></i>
+
+    </div>
+
+    <!-- RIGHT SIDE: CART + BELL + REGISTER -->
+    <div class="right-wrapper">
+      <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-bell"></i>
+      <button class="register-btn" id="regBtn" onclick="changeToLogout()">Register</button>
+    <div class="dropdown" id="dropdownMenu">
+          <div class="dropdown-header">My Accounts</div>
+          <a href="mypersonal.html">Personal Information<i class="fa-solid fa-arrow-right-long"></i></a>
+    
+        </div>
+    </div>
+
+  </div>
+
+  <!-- NAVIGATION BELOW -->
+  <nav class="nav-links">
+    <a onclick="goTo('home.html')">Home</a>
+    <a onclick="goTo('about.html')">About Us</a>
+    <a onclick="goTo('product.html')">Product</a>
+    <a onclick="goTo('service.html')">Service</a>
+    <a onclick="goTo('contact.html')">Contact</a>
+    <a onclick="goTo('blog.html')">Blogs</a>
+  </nav>
+
+</header>
+
+
+<section class="blog-section">
+    <h1 class="blog-title">Blogs</h1>
+
+   <div class="feature-card">
+    <div class="feature-image">
+        <img src="Images/Ellipse 85.png" alt="Icon">
+    </div>
+
+    <div class="feature-content">
+        <h2>Hardware Meets Elegance</h2>
+
+        <p><strong>Performance:</strong> Powered by the Snapdragon 8 Elite, backed with up to 16GB of RAM and 1TB of storage, this foldable offers flagship-level performance.</p>
+
+        <p><strong>Displays:</strong> A vibrant 7-inch poled main screen refreshes at 165Hz, while a 4.5-inch cover screen offers quick access to apps.</p>
+
+        <p><strong>Design:</strong> Meticulous details like vegan leather, Alcantara finishes, and a titanium hinge give it a luxe yet durable feel. Plus, it’s IP48 rated for water and dust resistance.</p>
+    </div>
+</div>
+<br><br>
+  <div class="feature-card">
+    <div class="feature-image">
+        <img src="Images/56c5bed7ee37838c514230ab6355f6aaf634aa8b.jpg" alt="Icon">
+    </div>
+
+    <div class="feature-content1">
+        <h2>Smart Features Go Mainstream</h2>
+
+        <p>Motorola packs the Razr Ultra with powerful AI features. Moto AI, Google</p>
+        <p>Gemini, Meta AI, and Perplexity tools are onboard, delivering features like </p>
+        <p>Look & Talk, Image Studio, and Playlist Studio</p>
+    </div>
+</div>
+<br><br>
+  <div class="feature-card">
+    <div class="feature-image">
+        <img src="Images/a31e3e591c61aeba181841ef46f366dad0b601c0.jpg" alt="Icon">
+    </div>
+
+    <div class="feature-content1">
+        <h2>Camera That Sees Clearly</h2>
+
+        <p>The camera setup includes three 50 MP lenses, fine-tuned with Pantone color </p>
+        <p> accuracy. AI-enhanced modes—like Group Shot and Action Shot—add versatility  </p>
+        <p>  to your photography toolkit.</p>
+    </div>
+</div>
+<br><br>
+  <div class="feature-card">
+    <div class="feature-image">
+        <img src="Images/bf67e341888ef2afdb342c43f25bcdd7e45d0830.jpg" alt="Icon">
+    </div>
+
+    <div class="feature-content">
+        <h2>Power & Privilege</h2>
+
+               <p><strong>Charging:</strong> Fast charging is supported—68W wired and 30W wireless—but <br>do note:the charger isn’t included.<br></p>
+
+        <p><strong>Updates:</strong> Software support is modest: just three years of updates, which 
+      lags behind industry leaders.</p>
+    </div>
+</div>
+</section>
+<br>
+
+<!--Footer-->
+<footer class="footer">
+  <div class="footer-container">
+    
+    <!-- LEFT LOGO + NAME -->
+    <div class="footer-logo-section">
+      <img src="Images/footerlogo.png" alt="Tech Company Logo">
+      <h2>Tech Company</h2>
+    </div>
+
+    <!-- FOOTER COLUMNS -->
+    <div class="footer-columns">
+
+      <div class="footer-col">
+        <h3>Company</h3>
+        <p>About US</p>
+        <p>Services</p>
+        <p>Community</p>
+        <p>Testimonial</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Support</h3>
+        <p>Help Center</p>
+        <p>Webians</p>
+        <p>Feedback</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Links</h3>
+        <p>Course</p>
+        <p>Service</p>
+        <p>All in ond</p>
+      </div>
+
+      <div class="footer-col contact">
+        <h3>Contact US</h3>
+        <p> <i class="fa-solid fa-address-book"></i>+917789879034</p>
+        <p><i class="fa-solid fa-envelope"></i> nazer2000@gmail</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- SOCIAL ICONS -->
+  <div class="footer-social">
+    <i class="fa-brands fa-google"></i>
+    <i class="fa-brands fa-twitter"></i>
+    <i class="fa-brands fa-linkedin"></i>
+    <i class="fa-brands fa-facebook-square"></i>
+  </div>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

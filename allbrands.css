@@ -1,0 +1,49 @@
+/* BRAND PAGE IDENTIFIER */
+.allbrands {
+    background: #ffffff;
+    font-family: 'Inika', serif;
+}
+
+/* TITLE */
+.brand-title {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+    margin-top: 40px;
+}
+
+/* SUBTITLE */
+.sub-title {
+    font-size: 27px;
+    font-weight: 700;
+    margin-left: 150px;
+    margin-top: 30px;
+    font-family: 'Inika', serif;
+}
+
+/* GRID */
+.brands-grid {
+    width: 90%;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 70px;
+    column-gap: 50px;
+}
+
+/* BRAND IMAGE BOX */
+.brand-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.brand-item img {
+    width: 260px;
+    object-fit: contain;
+}
+/* Electro products section spacing */
+.electro-grid {
+    margin-top: 30px;
+}
+

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tech Company Website</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inika:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link href="style.css" rel="stylesheet">
+<link href="contact.css" rel="stylesheet">
+</head>
+
+<body class="slide-in">
+<header class="header">
+
+  <div class="header-top">
+
+    <!-- LEFT SIDE: LOGO + COMPANY NAME -->
+    <div class="left-wrapper">
+      <img src="Images/logo1.png" class="logo">
+      <h2 class="company-name">Tech Company</h2>
+    </div>
+
+    <!-- SEARCH BAR (middle) -->
+    <div class="search-wrapper">
+      <input type="text" placeholder="Search For"  id="searchBox" onkeydown="checkEnter(event)">
+    
+       <i class="fa-solid fa-magnifying-glass"></i>
+
+    </div>
+
+    <!-- RIGHT SIDE: CART + BELL + REGISTER -->
+    <div class="right-wrapper">
+      <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-bell"></i>
+      <button class="register-btn" id="regBtn" onclick="changeToLogout()">Register</button>
+    <div class="dropdown" id="dropdownMenu">
+          <div class="dropdown-header">My Accounts</div>
+          <a href="mypersonal.html">Personal Information<i class="fa-solid fa-arrow-right-long"></i></a>
+    
+        </div>
+    </div>
+
+  </div>
+
+  <!-- NAVIGATION BELOW -->
+ <nav class="nav-links">
+    <a onclick="goTo('home.html')">Home</a>
+    <a onclick="goTo('about.html')">About Us</a>
+    <a onclick="goTo('product.html')">Product</a>
+    <a onclick="goTo('service.html')">Service</a>
+    <a onclick="goTo('contact.html')">Contact</a>
+    <a onclick="goTo('blog.html')">Blogs</a>
+  </nav>
+</header>
+
+<div class="page">
+    <h2 class="contact-title">Contact Us</h2>
+
+    <div class="contact-grid">
+
+      <!-- LEFT COLUMN -->
+      <div class="col-left">
+        <div class="contact-box small">Office No</div>
+        <div class="contact-box small">Customer Care No</div>
+        <div class="contact-box large">Office Address</div>
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <div class="col-right">
+        <div class="contact-box feedback">Feedback</div>
+        <div style="height:8px;"></div>
+        <div class="contact-box email">E-mail</div>
+<div class="media-support">
+    <div class="label">Medio Support</div>
+
+    <div class="arrow">
+        <span class="left"></span>
+        <span class="right"></span>
+    </div>
+
+    <div class="social-icons">
+        <img src="Images/w1.png">
+        <img src="Images/t1.png">
+        <img src="Images/y1.png">
+    </div>
+</div>
+
+
+      </div>
+
+    </div>
+
+   
+  </div>
+  <script src="script.js"></script>
+  </body>
+  </html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tech Company Website</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inika:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link href="style.css" rel="stylesheet">
+<style>
+    .signup {
+    width: 100%;
+    text-align: center;
+    padding-top: 80px;
+    font-family: "Poppins", sans-serif;
+}
+
+.signup form {
+    width: 70%;
+    margin: auto;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 25px;
+}
+
+.row input {
+    width: 280px;
+    padding: 14px 18px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: none;
+    background: #e0e0e0;
+    box-shadow: inset 0px 2px 4px rgba(0,0,0,0.15);
+    letter-spacing: 1px;
+}
+
+.login-btn {
+    padding: 10px 35px;
+    background: #00b22d;
+    border: none;
+    color: rgb(14, 13, 13);
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.note {
+    margin-top: 75px;
+    font-size: 14px;
+    color: #333;
+}
+
+.note .signin {
+    color: red;
+    font-weight: 600;
+    text-decoration: none;
+    margin-left: 4px;
+}
+
+</style>
+</head>
+
+<body class="slide-in">
+
+<header class="header">
+
+  <div class="header-top">
+
+    <!-- LEFT SIDE: LOGO + COMPANY NAME -->
+    <div class="left-wrapper">
+      <img src="Images/logo1.png" class="logo">
+      <h2 class="company-name">Tech Company</h2>
+    </div>
+
+    <!-- SEARCH BAR (middle) -->
+    <div class="search-wrapper">
+ <input type="text" placeholder="Search For"  id="searchBox" onkeydown="checkEnter(event)">
+    
+       <i class="fa-solid fa-magnifying-glass"></i>
+
+    </div>
+
+    <!-- RIGHT SIDE: CART + BELL + REGISTER -->
+    <div class="right-wrapper">
+      <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-bell"></i>
+      <button class="register-btn" id="regBtn" onclick="changeToLogout()">Register</button>
+    <div class="dropdown" id="dropdownMenu">
+          <div class="dropdown-header">My Accounts</div>
+          <a href="mypersonal.html">Personal Information<i class="fa-solid fa-arrow-right-long"></i></a>
+    
+        </div>
+    </div>
+
+  </div>
+
+  <!-- NAVIGATION BELOW -->
+  <nav class="nav-links">
+    <a onclick="goTo('home.html')">Home</a>
+    <a onclick="goTo('about.html')">About Us</a>
+    <a onclick="goTo('product.html')">Product</a>
+    <a onclick="goTo('service.html')">Service</a>
+    <a onclick="goTo('contact.html')">Contact</a>
+    <a onclick="goTo('blog.html')">Blogs</a>
+  </nav>
+
+</header>
+<div class="signup">
+
+    <form>
+        <div class="row">
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="E-Mail">
+        </div>
+
+        <div class="row">
+            <input type="password" placeholder="Password">
+            <input type="password" placeholder="Confirm Password">
+        </div>
+
+        <button type="submit" class="login-btn" onclick="window.location.href='home.html'">Login</button>
+
+        <p class="note">
+            You Already Create Account? Just 
+            <a href="home.html" class="signin">Sign In</a>
+        </p>
+    </form>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

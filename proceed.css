@@ -1,0 +1,265 @@
+ :root{
+    --card-bg: #fff;
+    --muted: #555;
+    --accent-green: #00c23c;
+    --cta-green: #00a83a;
+    --danger: #ff3b3b;
+    --offer-orange: #ff8c1a;
+    --shadow: 0 8px 20px rgba(0,0,0,0.12);
+    --radius: 12px;
+    --maxw: 920px;
+  }
+
+ 
+
+  /* Root container with requested class name */
+  .proceed {
+    width:80%;
+    max-width: var(--maxw);
+    background: transparent;
+    position: relative;
+    margin-left: 180px;
+    margin-top: 50px;
+  }
+
+  /* Top area: two product cards */
+  .proceed .top {
+    display:flex;
+    justify-content:space-between;
+    gap:24px;
+    align-items:flex-start;
+  }
+
+  .card {
+    width: calc(50% - 12px);
+    background: var(--card-bg);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    padding: 16px;
+    box-sizing: border-box;
+    border: 1px solid #ececec;
+  }
+
+  /* image box */
+  .card .imgwrap{
+    width:100%;
+    height:220px;
+    border-radius:10px;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background: #f4f6fb;
+  }
+  .card .imgwrap img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+  }
+
+  /* product info row under image */
+  .card .info {
+    margin-top:12px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+  }
+
+  .card .left {
+    text-align:left;
+  }
+  .card h3{
+    margin:0;
+    font-family: "Inika", serif;
+    font-size:18px;
+    color:#111;
+    letter-spacing:0.2px;
+  }
+
+  .price-inline{
+    font-size:18px;
+    color: var(--danger);
+    font-weight:700;
+    margin-top:6px;
+  }
+
+  /* rating stars under name */
+  .stars {
+    margin-top:10px;
+    display:flex;
+    gap:6px;
+    align-items:center;
+  }
+  .star {
+    width:18px;
+    height:18px;
+    display:inline-block;
+    filter: drop-shadow(0 1px 0 rgba(0,0,0,0.05));
+  }
+
+  /* Buy Now button on right */
+  .buywrap{
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .buy-now{
+    background: linear-gradient(#00c23c,#08a331);
+    border:none;
+    color:white;
+    padding:8px 18px;
+    border-radius:8px;
+    font-weight:700;
+    cursor:pointer;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+  }
+
+  /* Offer circle - absolutely centered between cards */
+  .offer-circle {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 170px; /* adjust to overlap like screenshot */
+    width:110px;
+    height:110px;
+    background: linear-gradient(#ff9b2b,#ff7a00);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    font-weight:700;
+    font-size:16px;
+    text-align:center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    z-index:20;
+  }
+
+  .offer-circle small{
+    display:block;
+    font-size:11px;
+    opacity:0.95;
+    line-height:1;
+  }
+
+  /* Divider spacing between top and price list */
+  .spacer {
+    height: 70px; /* space below cards for offer circle to overlap */
+  }
+
+  /* Price list area below */
+  .price-list {
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:20px;
+    margin-top: -40px; /* pull up slightly so totals align like screenshot */
+  }
+
+  .price-left {
+    width:60%;
+    padding-left:6px;
+  }
+  .price-left .line {
+    display:flex;
+    justify-content:flex-start;
+    align-items:center;
+    gap:10px;
+    padding:10px 0;
+    font-size:16px;
+    color: #111;
+  }
+
+  /* Right column with prices aligned right */
+  .price-right {
+    width:40%;
+    text-align:right;
+    font-size:16px;
+    padding-right:8px;
+  }
+
+  .price-right .price-row{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    gap:12px;
+    padding:10px 0;
+    position:relative;
+  }
+
+  .old {
+    color:#111;
+    text-decoration: line-through;
+    opacity:0.8;
+    margin-right:8px;
+  }
+  .new {
+    color: var(--danger);
+    font-weight:700;
+    margin-left:6px;
+  }
+
+  /* crossed effect with diagonal line (like screenshot) */
+  .price-right .price-row .strike-x {
+    position: absolute;
+    right: 86px; /* positions the diagonal line over the old price */
+    top: 50%;
+    width: 70px;
+    height: 1px;
+    background: transparent;
+    transform: rotate(-12deg) translateY(-50%);
+  }
+  .price-right .price-row .strike-x::after{
+    content: "";
+    display:block;
+    height:2px;
+    width:100%;
+    background: #111;
+    opacity:0.6;
+  }
+
+  /* total row */
+  .total-row {
+    margin-top:8px;
+    font-weight:700;
+    font-size:18px;
+    color: #111;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+  }
+
+  .total-amount{
+    color: #00b200;
+    font-weight:800;
+    font-size:20px;
+  }
+
+  /* Proceed button big center */
+  .proceed-cta {
+    margin:28px auto 0;
+    width:45%;
+    min-width:260px;
+    display:block;
+    padding:18px 24px;
+    background: linear-gradient(#16c04a,#00a83a);
+    color:white;
+    border-radius:14px;
+    border:none;
+    font-size:28px;
+    font-weight:700;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.16);
+    cursor:pointer;
+  }
+
+  /* small responsive tweaks */
+  @media (max-width:840px){
+    .top { flex-direction:column; }
+    .card { width:100%; }
+    .offer-circle{ top: 360px; left: calc(50% - 0px); }
+    .price-list { flex-direction:column; gap:10px; margin-top:10px; }
+    .price-right{ text-align:left; }
+    .proceed-cta{ width:90%; font-size:22px; }
+  }

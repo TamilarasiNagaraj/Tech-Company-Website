@@ -1,0 +1,80 @@
+.title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.brand-title {
+    font-size: 26px;
+    font-weight: 700;
+    margin: 30px 80px 15px;
+    color: #000;
+}
+
+.card-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    width:90%;
+    margin-left: 60px;
+}
+
+.card {
+    background: #e9e9e9;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+}
+
+.product-img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.product-type {
+    font-size: 15px;
+    margin-top: 0px;
+    text-align: left;
+}
+
+.price {
+    font-weight: 700;
+    font-size: 18px;
+    margin: 5px 0;
+    text-align: left;
+}
+
+.bottom-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 8px;
+}
+
+/* COLOR DOTS */
+.colors {
+    display: flex;
+    gap: 5px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.c1 { background: #3b3b3b; }
+.c2 { background: #7cb9c6; }
+.c3 { background: #4c9d95; }
+
+/* BUTTON */
+.btn {
+    background: #f4c300;
+    padding: 6px 14px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+}

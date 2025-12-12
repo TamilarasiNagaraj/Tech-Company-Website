@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tech Company Website</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inika:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link href="style.css" rel="stylesheet">
+<link href="realme.css" rel="stylesheet">
+</head>
+
+<body class="slide-in">
+
+<header class="header">
+
+  <div class="header-top">
+
+    <!-- LEFT SIDE: LOGO + COMPANY NAME -->
+    <div class="left-wrapper">
+      <img src="Images/logo1.png" class="logo">
+      <h2 class="company-name">Tech Company</h2>
+    </div>
+
+    <!-- SEARCH BAR (middle) -->
+    <div class="search-wrapper">
+      <input type="text" placeholder="Search For"  id="searchBox" onkeydown="checkEnter(event)">
+    
+       <i class="fa-solid fa-magnifying-glass"></i>
+
+    </div>
+
+    <!-- RIGHT SIDE: CART + BELL + REGISTER -->
+    <div class="right-wrapper">
+      <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-bell"></i>
+       <button class="register-btn" id="regBtn" onclick="changeToLogout()">Register</button>
+    <div class="dropdown" id="dropdownMenu">
+          <div class="dropdown-header">My Accounts</div>
+          <a href="mypersonal.html">Personal Information<i class="fa-solid fa-arrow-right-long"></i></a>
+    
+        </div>
+    </div>
+
+  </div>
+
+  <!-- NAVIGATION BELOW -->
+ <nav class="nav-links">
+    <a onclick="goTo('home.html')">Home</a>
+    <a onclick="goTo('about.html')">About Us</a>
+    <a onclick="goTo('product.html')">Product</a>
+    <a onclick="goTo('service.html')">Service</a>
+    <a onclick="goTo('contact.html')">Contact</a>
+    <a onclick="goTo('blog.html')">Blogs</a>
+  </nav>
+
+</header>
+
+<section class="realme-section">
+    <h2 class="brand-title">Realme</h2>
+
+    <div class="realme-grid">
+
+        <!-- CARD 1 -->
+        <div class="realme-card">
+            <img src="Images/Rectangle 245.png" class="product-img">
+            <h3 class="product-name">Realme C73</h3>
+            <p class="product-price">$14000</p>
+
+            <div class="bottom-row">
+                <div class="colors">
+                    <span class="clr c1"></span>
+                    <span class="clr c2"></span>
+                    <span class="clr c3"></span>
+                </div>
+                <button class="add-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="realme-card">
+            <img src="Images/Rectangle 246.png" class="product-img">
+            <h3 class="product-name">Realme Narzo 80</h3>
+            <p class="product-price">$9000</p>
+
+            <div class="bottom-row">
+                <div class="colors">
+                    <span class="clr c1"></span>
+                    <span class="clr c2"></span>
+                    <span class="clr c3"></span>
+                </div>
+                <button class="add-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="realme-card">
+            <img src="Images/Rectangle 247.png" class="product-img">
+            <h3 class="product-name">Realme Narzo 80x</h3>
+            <p class="product-price">$14000</p>
+
+            <div class="bottom-row">
+                <div class="colors">
+                    <span class="clr c1"></span>
+                    <span class="clr c2"></span>
+                    <span class="clr c3"></span>
+                </div>
+                <button class="add-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+            </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="realme-card">
+            <img src="Images/Rectangle 248.png" class="product-img">
+            <h3 class="product-name">Narzo 80 Pro</h3>
+            <p class="product-price">$22000</p>
+
+            <div class="bottom-row">
+                <div class="colors">
+                    <span class="clr c1"></span>
+                    <span class="clr c2"></span>
+                    <span class="clr c3"></span>
+                </div>
+                <button class="add-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+            </div>
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="realme-card">
+            <img src="Images/Rectangle 256.png" class="product-img">
+            <h3 class="product-name">Realme P3</h3>
+            <p class="product-price">$16500</p>
+
+            <div class="bottom-row">
+                <div class="colors">
+                    <span class="clr c1"></span>
+                    <span class="clr c2"></span>
+                    <span class="clr c3"></span>
+                </div>
+                <button class="add-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+            </div>
+        </div>
+
+        <!-- CARD 6 -->
+        <div class="realme-card">
+            <img src="Images/Rectangle 257.png" class="product-img">
+            <h3 class="product-name">Realme P1</h3>
+            <p class="product-price">$17000</p>
+
+            <div class="bottom-row">
+                <div class="colors">
+                    <span class="clr c1"></span>
+                    <span class="clr c2"></span>
+                    <span class="clr c3"></span>
+                </div>
+                <button class="add-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+            </div>
+        </div>
+
+        <!-- CARD 7 -->
+        <div class="realme-card">
+            <img src="Images/Rectangle 258.png" class="product-img">
+            <h3 class="product-name">Realme 15 Pro</h3>
+            <p class="product-price">$34000</p>
+
+            <div class="bottom-row">
+                <div class="colors">
+                    <span class="clr c1"></span>
+                    <span class="clr c2"></span>
+                    <span class="clr c3"></span>
+                </div>
+                <button class="add-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+            </div>
+        </div>
+
+        <!-- CARD 8 -->
+        <div class="realme-card">
+            <img src="Images/Rectangle 259.png" class="product-img">
+            <h3 class="product-name">Narzo 70</h3>
+            <p class="product-price">$17000</p>
+
+            <div class="bottom-row">
+                <div class="colors">
+                    <span class="clr c1"></span>
+                    <span class="clr c2"></span>
+                    <span class="clr c3"></span>
+                </div>
+                <button class="add-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+            </div>
+        </div>
+
+
+<!-- CARD 9 -->
+<div class="realme-card">
+    <img src="Images/Rectangle 251.png" class="product-img">
+    <h3 class="product-name">Realme GT7 Pro</h3>
+    <p class="product-price">$46500</p>
+
+    <div class="bottom-row">
+        <div class="colors">
+            <span class="clr c1"></span>
+            <span class="clr c2"></span>
+            <span class="clr c3"></span>
+        </div>
+        <button class="add-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+    </div>
+</div>
+
+<!-- CARD 10 -->
+<div class="realme-card">
+    <img src="Images/Rectangle 260.png" class="product-img">
+    <h3 class="product-name">Realme 11X</h3>
+    <p class="product-price">$28000</p>
+
+    <div class="bottom-row">
+        <div class="colors">
+            <span class="clr red"></span>
+            <span class="clr c2"></span>
+            <span class="clr c3"></span>
+        </div>
+        <button class="add-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+    </div>
+</div>
+
+<!-- CARD 11 -->
+<div class="realme-card">
+    <img src="Images/Rectangle 291.png" class="product-img">
+    <h3 class="product-name">Realme GT 6T</h3>
+    <p class="product-price">$28000</p>
+
+    <div class="bottom-row">
+        <div class="colors">
+            <span class="clr c1"></span>
+            <span class="clr c2"></span>
+            <span class="clr c3"></span>
+        </div>
+        <button class="add-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+    </div>
+</div>
+
+<!-- CARD 12 -->
+<div class="realme-card">
+    <img src="Images/Rectangle 292.png" class="product-img">
+    <h3 class="product-name">Realme P3x</h3>
+    <p class="product-price">$13000</p>
+
+    <div class="bottom-row">
+        <div class="colors">
+            <span class="clr c1"></span>
+            <span class="clr c2"></span>
+            <span class="clr c3"></span>
+        </div>
+        <button class="add-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+    </div>
+</div>
+
+<!-- CARD 13 -->
+<div class="realme-card">
+    <img src="Images/Rectangle 253.png" class="product-img">
+    <h3 class="product-name">Realme GT6</h3>
+    <p class="product-price">$30000</p>
+
+    <div class="bottom-row">
+        <div class="colors">
+            <span class="clr c1"></span>
+            <span class="clr c2"></span>
+            <span class="clr c3"></span>
+        </div>
+        <button class="add-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+    </div>
+</div>
+
+<!-- CARD 14 -->
+<div class="realme-card">
+    <img src="Images/Rectangle 293.png" class="product-img">
+    <h3 class="product-name">Realme C71</h3>
+    <p class="product-price">$11000</p>
+
+    <div class="bottom-row">
+        <div class="colors">
+            <span class="clr yellow"></span>
+            <span class="clr c1"></span>
+            <span class="clr c2"></span>
+        </div>
+        <button class="add-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+    </div>
+</div>
+
+<!-- CARD 15 -->
+<div class="realme-card">
+    <img src="Images/Rectangle 254.png" class="product-img">
+    <h3 class="product-name">Realme GT 7T</h3>
+    <p class="product-price">$34999</p>
+
+    <div class="bottom-row">
+        <div class="colors">
+            <span class="clr c1"></span>
+            <span class="clr c2"></span>
+            <span class="clr c3"></span>
+        </div>
+        <button class="add-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+    </div>
+</div>
+
+<!-- CARD 16 -->
+<div class="realme-card">
+    <img src="Images/Rectangle 294.png" class="product-img">
+    <h3 class="product-name">Realme</h3>
+    <p class="product-price">$35990</p>
+
+    <div class="bottom-row">
+        <div class="colors">
+            <span class="clr white"></span>
+            <span class="clr c1"></span>
+            <span class="clr c2"></span>
+        </div>
+        <button class="add-cart" onclick="window.location.href='proceed.html'">Add To Cart</button>
+    </div>
+</div>
+
+
+    </div>
+</section>
+
+
+
+
+<br>
+
+<!--Footer-->
+<footer class="footer">
+  <div class="footer-container">
+    
+    <!-- LEFT LOGO + NAME -->
+    <div class="footer-logo-section">
+      <img src="Images/footerlogo.png" alt="Tech Company Logo">
+      <h2>Tech Company</h2>
+    </div>
+
+    <!-- FOOTER COLUMNS -->
+    <div class="footer-columns">
+
+      <div class="footer-col">
+        <h3>Company</h3>
+        <p>About US</p>
+        <p>Services</p>
+        <p>Community</p>
+        <p>Testimonial</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Support</h3>
+        <p>Help Center</p>
+        <p>Webians</p>
+        <p>Feedback</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Links</h3>
+        <p>Course</p>
+        <p>Service</p>
+        <p>All in ond</p>
+      </div>
+
+      <div class="footer-col contact">
+        <h3>Contact US</h3>
+        <p> <i class="fa-solid fa-address-book"></i>+917789879034</p>
+        <p><i class="fa-solid fa-envelope"></i> nazer2000@gmail</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- SOCIAL ICONS -->
+  <div class="footer-social">
+    <i class="fa-brands fa-google"></i>
+    <i class="fa-brands fa-twitter"></i>
+    <i class="fa-brands fa-linkedin"></i>
+    <i class="fa-brands fa-facebook-square"></i>
+  </div>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
